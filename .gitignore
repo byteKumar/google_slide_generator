@@ -42,3 +42,7 @@ dist-ssr
 .env.production.local
 **.env
 mongo-desk-schema-test!README.md
+
+# Track root README only
+!/README.md
+.Rhistory
