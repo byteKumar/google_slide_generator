@@ -41,4 +41,4 @@ dist-ssr
 .env.test.local
 .env.production.local
 **.env
-mongo-desk-schema-test
+mongo-desk-schema-test!README.md
